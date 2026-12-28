@@ -127,8 +127,6 @@ Recientemente presenté mi tesis de pregrado, en la que integré Python, teledet
 1. ⬆️ Pushed undefined commit(s) to [yuritrojasmantilla/CampusTech_Examen](https://github.com/yuritrojasmantilla/CampusTech_Examen)<br>
 2. ⬆️ Pushed undefined commit(s) to [yuritrojasmantilla/CampusTech_Examen](https://github.com/yuritrojasmantilla/CampusTech_Examen)<br>
 3. 💪 Opened PR [#1](undefined) in [yuritrojasmantilla/CampusTech_Examen](https://github.com/yuritrojasmantilla/CampusTech_Examen)<br>
-4. ⬆️ Pushed undefined commit(s) to [yuritrojasmantilla/yuritrojasmantilla](https://github.com/yuritrojasmantilla/yuritrojasmantilla)<br>
-5. ⬆️ Pushed undefined commit(s) to [yuritrojasmantilla/yuritrojasmantilla](https://github.com/yuritrojasmantilla/yuritrojasmantilla)<br>
 <!--RECENT_ACTIVITY:end-->
 ---
 
